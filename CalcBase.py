@@ -53,14 +53,6 @@ while (select != 4):
                 lunghezza -= 1
             return NumeroConvertito
 
-    print(ConvertiNumeroInBase().lstrip("0"))
-
-   
-
-    numero = str(input("inserire il numero da convertire in base 10\n")).upper()
-    base = int(input("inserire la base in cui il numero è espresso\n"))
-
-    print(ConvertiNumeroInBase10(base,numero))
 
 
 
